@@ -1,0 +1,49 @@
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Build artifacts
+target/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.bak
+
+# Test reports and results
+test-output/
+surefire-reports/
+allure-results/
+*.html
+*.xml
+*.json
+
+# Driver executables (if not managed by WebDriverManager)
+chromedriver.exe
+chromedriver-mac-arm64/
+chromedriver-mac-arm64.zip
+geckodriver.exe
+msedgedriver.exe
+IEDriverServer.exe
+operadriver.exe
+
+# Dependency caches
+.m2/repository/
+node_modules/
+venv/
+
+# Environment specific files
+config.properties
+application.properties
+*.env
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
